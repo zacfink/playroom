@@ -2,6 +2,8 @@
 
 # Playroom
 
+**Alpha:** it's early, so expect rough edges.
+
 Every button, card and icon from all my projects, in one place to play with.
 
 - Drag pieces onto the canvas, then restyle them or break them apart.
