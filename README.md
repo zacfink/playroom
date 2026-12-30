@@ -2,7 +2,7 @@
 
 # Playroom
 
-**Alpha:** it's early, so expect rough edges.
+**Alpha:** it works, but it's rough and features may be missing.
 
 Every button, card and icon from all my projects, in one place to play with.
 
